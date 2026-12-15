@@ -1,6 +1,3 @@
-# Blinkit business_Audit-Dashboard
-Blinkit Audit Full Business &amp; Data Analytics Dashboard
-
 # Blinkit Sales & Outlet Performance Analysis
 
 An end-to-end Business Intelligence (BI) project combining SQL data cleaning, KPI aggregation, and an interactive sales dashboard for **Blinkit** (`8,523` items across multiple outlet types, sizes, and tiers)[cite: 1, 2].
